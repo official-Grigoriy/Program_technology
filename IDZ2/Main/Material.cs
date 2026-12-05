@@ -4,7 +4,10 @@ using System.Text;
 
 namespace Main
 {
-    internal class Material
+    public enum Material
     {
+        Wood,
+        Metal,
+        Plastic
     }
 }

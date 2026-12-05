@@ -4,7 +4,7 @@ using System.Text;
 
 namespace Main
 {
-    internal class Furniture
+    public abstract class Furniture
     {
         private int _id;
 
@@ -16,7 +16,7 @@ namespace Main
         /// <summary>
         /// получает или задает стоимость
         /// </summary>
-        public int Price { get; set; }
+        public decimal Price { get; set; }
 
         /// <summary>
         /// получает или задает материал(по умолчанию дерево)
@@ -45,7 +45,7 @@ namespace Main
         /// коструктор только с именем
         /// </summary>
         /// <param name="name"></param>
-        Furniture(string name) : this(0, name, 0) { }
+        public Furniture(string name) : this(0, name, 0) { }
 
         /// <summary>
         /// описание мебели
