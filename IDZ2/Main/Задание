@@ -1,0 +1,34 @@
+Вариант 7. Мебель
+Перечисление Material:
+
+Значения: Wood, Metal, Plastic
+Значение по умолчанию: Material.Wood
+Интерфейс: IAssemblable { void Assemble(); }
+
+
+Базовый класс Furniture:
+Приватное поле: _id
+Автосвойства: Name, Price
+Свойство-перечисление: public Material Material { get; set; } = Material.Wood;
+Вычисляемое: PriceWithVat => Price * 1.2m
+Конструкторы: Furniture(int id, string name, decimal price), Furniture(string name) : this(0, name, 0)
+Абстрактный метод Describe()
+
+
+Наследники:
+Chair — автосвойство LegsCount, вычисляемое IsStool
+Table : Furniture, IAssemblable — автосвойство SeatsCount, вычисляемое IsBigTable, Assemble()
+Wardrobe — автосвойство ShelvesCount, вычисляемое IsSpacious
+
+
+Пример вывода:
+[Chair] Stool, 1500, material: Wood, legs: 3
+  price with VAT: 1800
+Chair is a stool.
+Chair cannot be assembled.
+----------------------------------------
+[Table] Dining, 8000, material: Wood, seats: 6
+  price with VAT: 9600
+Table seats 6 people.
+Table assembled successfully.
+----------------------------------------
