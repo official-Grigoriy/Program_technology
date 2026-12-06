@@ -32,6 +32,7 @@ namespace Main
             LegsCount = legsCount;
         }
 
+
         /// <summary>
         /// вывод описания и проверка на IsStool
         /// </summary>

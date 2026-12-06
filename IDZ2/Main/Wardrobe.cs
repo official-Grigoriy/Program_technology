@@ -4,7 +4,7 @@ using System.Text;
 
 namespace Main
 {
-    internal class Wardrobe : Furniture
+    internal class Wardrobe : Furniture, IAssemblable
     {
         /// <summary>
         /// получение кол-ва полок
@@ -27,6 +27,11 @@ namespace Main
             Name = name;
             Price = price;
             ShelvesCount = shelvesCount;
+        }
+
+        public void Assemble()
+        {
+            System.Console.WriteLine("Wardrobe assembled successfully.");
         }
 
         /// <summary>
